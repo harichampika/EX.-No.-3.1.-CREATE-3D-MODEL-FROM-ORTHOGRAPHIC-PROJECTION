@@ -18,6 +18,7 @@ Step 1: Study the drawing
  • Note the dimensions, holes, slots and curves.
    
  • Use a 1:1 scale if space allows.
+ 
 Step 2: Front View • Draw a horizontal reference line.
 
    • Draw the R16 rounded end and the Ø16 hole.
@@ -27,6 +28,7 @@ Step 2: Front View • Draw a horizontal reference line.
    • Set hole centre to shoulder at 36 mm and add the 32 mm extension.
    
    • Add centre lines and hidden lines.
+   
 Step 3: Top View • Place it above the Front View and project lines upward.
 
    • Mark the 40 mm width, split as 11 + 18 + 11 mm.
@@ -46,6 +48,7 @@ Step 4: Right Side View
   • Add the Ø18 hole with its centre lines.
   
   • Show internal edges with hidden lines.
+  
 Step 5: Finish the model
 
  • Use Extrude (E) to give the sketches depth.
