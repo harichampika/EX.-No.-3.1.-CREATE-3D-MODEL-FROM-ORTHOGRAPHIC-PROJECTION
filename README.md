@@ -51,9 +51,11 @@ Step 5: Finish the model
  • Use Extrude (E) to give the sketches depth.
  
  • Use Fillet (F) to round edges where needed
+ 
 <img width="427" height="418" alt="image" src="https://github.com/user-attachments/assets/e3a198a5-e234-46c6-b0ab-aa2cabe44900" />
 
 The 3D model of the component
+
 <img width="426" height="428" alt="image" src="https://github.com/user-attachments/assets/05ca7314-82dd-4e15-b996-f3a1b47cb9a4" />
 
 ## OUTPUT:
